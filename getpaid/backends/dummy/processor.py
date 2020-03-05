@@ -44,4 +44,4 @@ class PaymentProcessor(BaseProcessor):
         )
 
     def get_redirect_url(self):
-        return reverse("getpaid:dummy:gateway")
+        return reverse("getpaid:dummy:gateway")  # fake gateway
