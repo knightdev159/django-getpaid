@@ -37,19 +37,6 @@ Contents:
 Development team
 ================
 
-Project leader:
-
-* Dominik Kozaczko <https://github.com/dekoza>
-
-Original author:
-
-* Krzysztof Dorosz <https://github.com/cypreess>.
-
-Contributors:
-
-* Paweł Bielecki <https://github.com/pawciobiel>
-* Bernardo Pires Carneiro <https://github.com/bcarneiro>
-
 Sponsors:
 
 * `ClearCode <https://clearcode.cc/>`_

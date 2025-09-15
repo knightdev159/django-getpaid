@@ -172,23 +172,6 @@ Running Tests
     poetry run tox
 
 
-Alternatives
-============
-
-* `django-payments <https://github.com/mirumee/django-payments>`_
-
-
-Credits
-=======
-
-Created by `Krzysztof Dorosz <https://github.com/cypreess>`_.
-Redesigned and rewritten by `Dominik Kozaczko <https://github.com/dekoza>`_.
-
-
-Development of version 2.0 sponsored by `SUNSCRAPERS <https://sunscrapers.com/>`_
-
-
-
 Disclaimer
 ==========
 
